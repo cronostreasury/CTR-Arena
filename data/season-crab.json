@@ -1,18 +1,18 @@
 {
-  "updatedAt": 1796379174,
+  "updatedAt": 1796411557,
   "seasonStart": 1783641600,
   "seasonEnd": 1786233600,
   "seasonDays": 30,
   "market": {
-    "price": 1.018e-11,
-    "change24h": -2.42,
-    "volume24h": 2.3,
-    "liquidity": 1878.01,
-    "buys24h": 0,
-    "sells24h": 3
+    "price": 1.061e-11,
+    "change24h": -0.4,
+    "volume24h": 5.21,
+    "liquidity": 1949.1,
+    "buys24h": 1,
+    "sells24h": 1
   },
   "stats": {
-    "totalTrades": 539,
+    "totalTrades": 541,
     "totalBuys": 97,
     "totalSells": 83,
     "totalWallets": 71,
@@ -785,7 +785,7 @@
       "sV": 78.94,
       "bC": 0,
       "sC": 1220268462375.5786,
-      "balC": 0,
+      "balC": 905648542416.853,
       "aw": 0,
       "hb": 1.5,
       "n": 2,
@@ -1018,6 +1018,24 @@
     }
   },
   "trades": [
+    {
+      "h": "0xa02588eb92adb162b890474b10fbe2b7542662ebc9299ac86f54e4684a2e947d",
+      "t": 1796410300,
+      "ty": "buy",
+      "w": "0x98d78881eb256e7b702d7cae979f480b5fa05808",
+      "ctr": 403839346061.04,
+      "usd": 4.28,
+      "s": 0
+    },
+    {
+      "h": "0x8edb21abaab078009e36ccc68fb76d35e511f7f3f60cfe1b1aa1ba60efac1049",
+      "t": 1796385936,
+      "ty": "sell",
+      "w": "0x2679ab6ae89bfae6f223bc7cb949365fd9f39456",
+      "ctr": 88322881429.8,
+      "usd": 0.94,
+      "s": 0
+    },
     {
       "h": "0x0f32a35ee19b2f017fb03a31b2f84c4606487dbdaab2a9835a78e71a15922021",
       "t": 1796304949,
@@ -1898,24 +1916,6 @@
       "w": "0xd2b99fa36ae577ca8dba742bb275d6629cbca9c5",
       "ctr": 138864841919.22,
       "usd": 3.07,
-      "s": 0
-    },
-    {
-      "h": "0xff25029c333f0e51abb02ee234724db09eca346fe4b0a1dd3022ae619db25eef",
-      "t": 1791722006,
-      "ty": "buy",
-      "w": "0x20ea05cf23d800e45352c9c61ae906424442abd8",
-      "ctr": 79185913016.41,
-      "usd": 1.71,
-      "s": 0
-    },
-    {
-      "h": "0x9f58d79035e9d40c2321a4a619e9957d1a7f8b3387ff9fa50b4e40d15107edab",
-      "t": 1791591954,
-      "ty": "buy",
-      "w": "0x98b44f447b9be604c5df1d1c3d29ab7a8d60eb5c",
-      "ctr": 90451849761.64,
-      "usd": 2.05,
       "s": 0
     }
   ],
