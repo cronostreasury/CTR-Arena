@@ -1,18 +1,18 @@
 {
-  "updatedAt": 1797179622,
+  "updatedAt": 1797230486,
   "seasonStart": 1782864000,
   "seasonEnd": 1785456000,
   "seasonDays": 30,
   "market": {
-    "price": 0.000003379,
-    "change24h": -7.32,
-    "volume24h": 143.18,
-    "liquidity": 1266.14,
-    "buys24h": 7,
-    "sells24h": 10
+    "price": 0.000003111,
+    "change24h": -20.94,
+    "volume24h": 101.07,
+    "liquidity": 1193.46,
+    "buys24h": 2,
+    "sells24h": 9
   },
   "stats": {
-    "totalTrades": 1519,
+    "totalTrades": 1521,
     "totalBuys": 406,
     "totalSells": 183,
     "totalWallets": 62,
@@ -43,7 +43,7 @@
       "sV": 230.59,
       "bC": 35045262.6873,
       "sC": 18718176.2851,
-      "balC": 44732012.8463,
+      "balC": 40287568.8463,
       "aw": 0.5617,
       "hb": 1.5,
       "n": 138,
@@ -113,7 +113,7 @@
       "sV": 715.56,
       "bC": 0,
       "sC": 42046111.3212,
-      "balC": 80690.3253,
+      "balC": 52513.4725,
       "aw": 0,
       "hb": 1.5,
       "n": 78,
@@ -892,6 +892,24 @@
     }
   },
   "trades": [
+    {
+      "h": "0x448a4fa74842499525ad904577b68b122bec3e0d2375e5ceeccb2e1edb966c17",
+      "t": 1797222759,
+      "ty": "sell",
+      "w": "0x70f64a833aa1003bf76341e3c8e0d28766978be2",
+      "ctr": 354465.94,
+      "usd": 1.1,
+      "s": 0
+    },
+    {
+      "h": "0xa367aafa0b0317196735289c3542da780183e16e9da8d44908040bf6b327951a",
+      "t": 1797222669,
+      "ty": "sell",
+      "w": "0x2bce55b5f8877abc571dfee10b8a62adbf3a3b49",
+      "ctr": 3999999.6,
+      "usd": 12.44,
+      "s": 0
+    },
     {
       "h": "0x65b75633426e4a7bd4351fa6a09444a246cbf7d506eb6f37f98000abc9c5c935",
       "t": 1797162680,
@@ -1772,24 +1790,6 @@
       "w": "0x8871bbe99c1aace0d3fe1752b032e3b6057ac5a2",
       "ctr": 1015313.67,
       "usd": 3.26,
-      "s": 0
-    },
-    {
-      "h": "0xfde03bc3e14e874a6251ac0edff98639b9d4574c67859fc8b12e3ac8287f8eed",
-      "t": 1795192704,
-      "ty": "sell",
-      "w": "0x580837bf30d5e3ec24c409887e809ffd11ef4bed",
-      "ctr": 101316.5,
-      "usd": 0.32,
-      "s": 0
-    },
-    {
-      "h": "0xec133fbfdde41325718202baa8b1425cb2ad243a9025bb692e1263bcb8efcb44",
-      "t": 1795184987,
-      "ty": "sell",
-      "w": "0x70f64a833aa1003bf76341e3c8e0d28766978be2",
-      "ctr": 633646.04,
-      "usd": 2.01,
       "s": 0
     }
   ],
