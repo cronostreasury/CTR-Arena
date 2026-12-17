@@ -1,18 +1,18 @@
 {
-  "updatedAt": 1797516694,
+  "updatedAt": 1797533954,
   "seasonStart": 1782864000,
   "seasonEnd": 1785456000,
   "seasonDays": 30,
   "market": {
-    "price": 0.000002594,
-    "change24h": 0,
-    "volume24h": 3.94,
-    "liquidity": 1094.94,
+    "price": 0.000002625,
+    "change24h": -0.12,
+    "volume24h": 1.27,
+    "liquidity": 1110.47,
     "buys24h": 0,
-    "sells24h": 1
+    "sells24h": 2
   },
   "stats": {
-    "totalTrades": 1526,
+    "totalTrades": 1527,
     "totalBuys": 406,
     "totalSells": 183,
     "totalWallets": 62,
@@ -113,7 +113,7 @@
       "sV": 715.56,
       "bC": 0,
       "sC": 42046111.3212,
-      "balC": 376650.6555,
+      "balC": 430819.9165,
       "aw": 0,
       "hb": 1.5,
       "n": 78,
@@ -892,6 +892,15 @@
     }
   },
   "trades": [
+    {
+      "h": "0x60998695e732b74bc94922cf112d34a83a99bb89d77f3b60196246687a09b667",
+      "t": 1797518425,
+      "ty": "sell",
+      "w": "0x8dc969e8cef6e20a87aecb439a68fc761255393b",
+      "ctr": 365642.51,
+      "usd": 0.96,
+      "s": 0
+    },
     {
       "h": "0x15bb28d132fd1dd06718ef6734fc040c4905c43a10f125f7a473c483790a2af1",
       "t": 1797430927,
@@ -1781,15 +1790,6 @@
       "w": "0x70f64a833aa1003bf76341e3c8e0d28766978be2",
       "ctr": 693905.94,
       "usd": 1.79,
-      "s": 0
-    },
-    {
-      "h": "0x76ccc864c9e5c8af16589ea7aa161f1b3249e3145b443d14838f36b74cf7c5ea",
-      "t": 1795313618,
-      "ty": "buy",
-      "w": "0x15f31e5e268ff2e1e21d6e9c7ec6e9045dcf04e2",
-      "ctr": 110739.56,
-      "usd": 0.29,
       "s": 0
     }
   ],
