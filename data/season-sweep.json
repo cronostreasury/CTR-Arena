@@ -1,18 +1,18 @@
 {
-  "updatedAt": 1797731579,
+  "updatedAt": 1797750669,
   "seasonStart": 1782864000,
   "seasonEnd": 1785456000,
   "seasonDays": 30,
   "market": {
-    "price": 0,
-    "change24h": 0,
-    "volume24h": 0,
-    "liquidity": 0,
-    "buys24h": 0,
-    "sells24h": 0
+    "price": 0.000002591,
+    "change24h": -3.23,
+    "volume24h": 17.36,
+    "liquidity": 1065.74,
+    "buys24h": 7,
+    "sells24h": 4
   },
   "stats": {
-    "totalTrades": 1529,
+    "totalTrades": 1538,
     "totalBuys": 406,
     "totalSells": 183,
     "totalWallets": 62,
@@ -29,7 +29,7 @@
       "sV": 230.59,
       "bC": 35045262.6873,
       "sC": 18718176.2851,
-      "balC": 42152003.8775,
+      "balC": 93135670.9481,
       "aw": 0.5617,
       "hb": 1.5,
       "n": 138,
@@ -57,7 +57,7 @@
       "sV": 0,
       "bC": 228049.8102,
       "sC": 0,
-      "balC": 3805718.3643,
+      "balC": 3915679.5005,
       "aw": 1,
       "hb": 1.5,
       "n": 7,
@@ -113,7 +113,7 @@
       "sV": 715.56,
       "bC": 0,
       "sC": 42046111.3212,
-      "balC": 64799.0151,
+      "balC": 70332.7319,
       "aw": 0,
       "hb": 1.5,
       "n": 78,
@@ -295,7 +295,7 @@
       "sV": 72.55,
       "bC": 1170471.8357,
       "sC": 3975206.6213,
-      "balC": 101907.9769,
+      "balC": 0,
       "aw": 0,
       "hb": 1.5,
       "n": 6,
@@ -883,7 +883,7 @@
       "sV": 18.23,
       "bC": 0,
       "sC": 1052162.8857,
-      "balC": 0,
+      "balC": 23190.3048,
       "aw": 0,
       "hb": 1.5,
       "n": 1,
@@ -892,6 +892,87 @@
     }
   },
   "trades": [
+    {
+      "h": "0xb35f4df23c4ed13649eda681a505deac1a55365c685040e00b123b15bb023dea",
+      "t": 1797750184,
+      "ty": "sell",
+      "w": "0x70f64a833aa1003bf76341e3c8e0d28766978be2",
+      "ctr": 474745.94,
+      "usd": 1.23,
+      "s": 0
+    },
+    {
+      "h": "0xe23bbf3fcd59851115c5735c5d90f30c147bedf9b655d636663326dd0d4e8c0b",
+      "t": 1797750126,
+      "ty": "buy",
+      "w": "0x52f6fe15034ffad0e32941d9fff857c9e5235a13",
+      "ctr": 394660.23,
+      "usd": 1.02,
+      "s": 0
+    },
+    {
+      "h": "0xcce1e417a0f64da60c1f3456d53ab1da34f3bd40d260edca53a18f50f20e99b4",
+      "t": 1797750117,
+      "ty": "buy",
+      "w": "0x52f6fe15034ffad0e32941d9fff857c9e5235a13",
+      "ctr": 396658.32,
+      "usd": 1.03,
+      "s": 0
+    },
+    {
+      "h": "0xc32d1cadf1cf7f05afe242d9f35f28adb51a852b4be94a61be0d5d100f50b0df",
+      "t": 1797750102,
+      "ty": "buy",
+      "w": "0x52f6fe15034ffad0e32941d9fff857c9e5235a13",
+      "ctr": 1602122.44,
+      "usd": 4.15,
+      "s": 0
+    },
+    {
+      "h": "0x3993218b4ab9c4b148e2941e796a87d591bedee75fd5a3a657652e8de359d25c",
+      "t": 1797750094,
+      "ty": "buy",
+      "w": "0x52f6fe15034ffad0e32941d9fff857c9e5235a13",
+      "ctr": 1630980.84,
+      "usd": 4.23,
+      "s": 0
+    },
+    {
+      "h": "0x4b32961efe966f3ebf6b0b0a053c0bc032e8ca9bcdbc5fdacbbc8b190ce4636e",
+      "t": 1797746776,
+      "ty": "sell",
+      "w": "0xed5492cffaf678549fd1f61c2cfdd2a1fc4cfd18",
+      "ctr": 398762.65,
+      "usd": 1.03,
+      "s": 0
+    },
+    {
+      "h": "0x81f7a62cbdce63ab3f27e8601e2185f9c303713dc9115d35919fd0c97fdcc169",
+      "t": 1797741436,
+      "ty": "buy",
+      "w": "0x2bce55b5f8877abc571dfee10b8a62adbf3a3b49",
+      "ctr": 143773.72,
+      "usd": 0.37,
+      "s": 0
+    },
+    {
+      "h": "0x503c51119509f78a15b75e4e776f081c718b297bf578ada04a38c985fb6fb7e5",
+      "t": 1797741429,
+      "ty": "buy",
+      "w": "0x2bce55b5f8877abc571dfee10b8a62adbf3a3b49",
+      "ctr": 281507.95,
+      "usd": 0.73,
+      "s": 0
+    },
+    {
+      "h": "0x27646ebd4542a7451d72b0876e895144c9ecff0276ff6ae38c0535204b6ca672",
+      "t": 1797741421,
+      "ty": "buy",
+      "w": "0x2bce55b5f8877abc571dfee10b8a62adbf3a3b49",
+      "ctr": 563138.87,
+      "usd": 1.46,
+      "s": 0
+    },
     {
       "h": "0xed8e9b5c41c622e29083afa22d40fc47d4473a5e8cd5c4317f039efc61957743",
       "t": 1797575111,
@@ -1709,87 +1790,6 @@
       "w": "0x877afa00bf7fb462028f48ebab8641a082f681e3",
       "ctr": 122162.25,
       "usd": 0.29,
-      "s": 0
-    },
-    {
-      "h": "0x3fa19bbbd852c2c92275eb3fec863199c0debe20ed8f6a83be62cbfac26e81f2",
-      "t": 1795801356,
-      "ty": "buy",
-      "w": "0x877afa00bf7fb462028f48ebab8641a082f681e3",
-      "ctr": 181855.68,
-      "usd": 0.43,
-      "s": 0
-    },
-    {
-      "h": "0x54f3dcc1f179ccfc6fef09f144cf195d60ee06219949b005b20dc32473b3d0e6",
-      "t": 1795581742,
-      "ty": "buy",
-      "w": "0x34ba7dcc4691b80be3cca15cc532b03d51de51d6",
-      "ctr": 148314.7,
-      "usd": 0.35,
-      "s": 0
-    },
-    {
-      "h": "0x92a6f63e0c7ac9b88c5120085c8edfc90ff85723150d0fcbb60b112fd68bc9f5",
-      "t": 1795572723,
-      "ty": "sell",
-      "w": "0x70f64a833aa1003bf76341e3c8e0d28766978be2",
-      "ctr": 547752.31,
-      "usd": 1.29,
-      "s": 0
-    },
-    {
-      "h": "0x35c27659235807da34e54cbf0ef7d44b680a23a74e7aed0cea631d2e8a6c2c37",
-      "t": 1795572641,
-      "ty": "sell",
-      "w": "0x2bce55b5f8877abc571dfee10b8a62adbf3a3b49",
-      "ctr": 5958151.41,
-      "usd": 13.98,
-      "s": 0
-    },
-    {
-      "h": "0x1d0fe585cfc68bf7a9c6de2484b11c6ac4149c2519b1dd950aecc1f093f12e51",
-      "t": 1795543065,
-      "ty": "sell",
-      "w": "0xb6f737af7159d7c4711db5564f5238ea7e56908f",
-      "ctr": 206929.24,
-      "usd": 0.51,
-      "s": 0
-    },
-    {
-      "h": "0x821b694fa62e01dbf5335e06bdbc0a028beb531835ebe8c853ddbce693492be4",
-      "t": 1795464402,
-      "ty": "sell",
-      "w": "0x580837bf30d5e3ec24c409887e809ffd11ef4bed",
-      "ctr": 29416.42,
-      "usd": 0.08,
-      "s": 0
-    },
-    {
-      "h": "0x7a23152bdad138b8080c46f512af9ba3db6324bd1d31c96534624230c147ad22",
-      "t": 1795329525,
-      "ty": "buy",
-      "w": "0x34ba7dcc4691b80be3cca15cc532b03d51de51d6",
-      "ctr": 140224.71,
-      "usd": 0.36,
-      "s": 0
-    },
-    {
-      "h": "0x63f6df0da9bfd62bb3235d60bfd24d1675c575b378318c56a1b3d858daf10a44",
-      "t": 1795314334,
-      "ty": "sell",
-      "w": "0x70f64a833aa1003bf76341e3c8e0d28766978be2",
-      "ctr": 568602.09,
-      "usd": 1.46,
-      "s": 0
-    },
-    {
-      "h": "0xb1419ade8c2a7ecc5c26f03cf8df2fb5a069c68e172afd16869aefe01bf5c515",
-      "t": 1795314290,
-      "ty": "buy",
-      "w": "0x2bce55b5f8877abc571dfee10b8a62adbf3a3b49",
-      "ctr": 350804.26,
-      "usd": 0.9,
       "s": 0
     }
   ],
