@@ -1,14 +1,14 @@
 {
-  "updatedAt": 1798094969,
+  "updatedAt": 1798122468,
   "seasonStart": 1782864000,
   "seasonEnd": 1785456000,
   "seasonDays": 30,
   "market": {
     "price": 0.000001074,
-    "change24h": 2.46,
-    "volume24h": 1.83,
+    "change24h": -0.57,
+    "volume24h": 1.52,
     "liquidity": 704.44,
-    "buys24h": 1,
+    "buys24h": 0,
     "sells24h": 4
   },
   "stats": {
