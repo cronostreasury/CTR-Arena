@@ -1,18 +1,18 @@
 {
-  "updatedAt": 1798073442,
+  "updatedAt": 1798094969,
   "seasonStart": 1782864000,
   "seasonEnd": 1785456000,
   "seasonDays": 30,
   "market": {
-    "price": 0.000001048,
-    "change24h": 0,
-    "volume24h": 0.31,
-    "liquidity": 684.56,
+    "price": 0.000001074,
+    "change24h": 2.46,
+    "volume24h": 1.83,
+    "liquidity": 704.44,
     "buys24h": 1,
-    "sells24h": 0
+    "sells24h": 4
   },
   "stats": {
-    "totalTrades": 1578,
+    "totalTrades": 1580,
     "totalBuys": 406,
     "totalSells": 183,
     "totalWallets": 62,
@@ -99,7 +99,7 @@
       "sV": 715.56,
       "bC": 0,
       "sC": 42046111.3212,
-      "balC": 399614.5735,
+      "balC": 50608.5849,
       "aw": 0,
       "hb": 1.5,
       "n": 78,
@@ -892,6 +892,24 @@
     }
   },
   "trades": [
+    {
+      "h": "0x2fc016d541e8d22833ee152238f9b17ceebcacbf7ddc0d98fcd201c5568336aa",
+      "t": 1798091267,
+      "ty": "sell",
+      "w": "0x70f64a833aa1003bf76341e3c8e0d28766978be2",
+      "ctr": 227738.63,
+      "usd": 0.24,
+      "s": 0
+    },
+    {
+      "h": "0x88b9726825dbc1c47c08d1b16617b03bc60b516995d05650514cd76db4f40ddf",
+      "t": 1798091228,
+      "ty": "sell",
+      "w": "0xb6f737af7159d7c4711db5564f5238ea7e56908f",
+      "ctr": 479120.74,
+      "usd": 0.51,
+      "s": 0
+    },
     {
       "h": "0xf798f3cb97b95cddcdaaaa45a5456ed609da0f03b19a2e064d0fea59e0216715",
       "t": 1798009036,
@@ -1772,24 +1790,6 @@
       "w": "0x70f64a833aa1003bf76341e3c8e0d28766978be2",
       "ctr": 1995826.66,
       "usd": 6.83,
-      "s": 0
-    },
-    {
-      "h": "0x50e7e5d0cae34106c9934b853e4fa43da4cc6b58a05bebd66d8655d924649e36",
-      "t": 1796690110,
-      "ty": "buy",
-      "w": "0x52f6fe15034ffad0e32941d9fff857c9e5235a13",
-      "ctr": 14813813.27,
-      "usd": 50.68,
-      "s": 0
-    },
-    {
-      "h": "0x793a342a3f67c52495bc26eff0200a06e18e57d003a7bae78193ee3f9ba8f644",
-      "t": 1796690110,
-      "ty": "sell",
-      "w": "0x04dbc53c21a6b3fd41a0c000d77223adf8767b26",
-      "ctr": 201923.99,
-      "usd": 0.69,
       "s": 0
     }
   ],
